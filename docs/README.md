@@ -11,70 +11,7 @@
 |Docswell|<https://www.docswell.com/user/shumizu418128>|
 |connpass|<https://connpass.com/user/shumizu418128/>|
 |GitHub|<https://github.com/shumizu418128>|
-
----
-
-## 保有スキル（実務経験のあるスキル）
-
-- 機械学習
-- 自然言語処理
-- 数理最適化 単目的・多目的
-- Web 制作（Django / Flask / Astro / React を使ったフルスタック開発）
-- 多言語対応（i18n）
-- サーバーレス開発（AWS Lambda / SAM、Cloudflare Workers）
-- 画像処理・OCR
-
----
-
-## 技術スタック
-
-### 言語
-
-- HTML
-- CSS (Tailwind CSS)
-- JavaScript
-  - React
-  - Next.js
-  - Remix / React Router
-  - Vite
-- TypeScript
-  - Astro
-- Python
-  - Flask
-  - Streamlit
-- MATLAB
-- Java
-- Kotlin（Jetpack Compose）
-- C
-- C++
-- Go
-- Deno
-
-### クラウド
-
-- GCP
-- AWS
-- Azure
-- Cloudflare
-- Render
-- Vercel
-- Netlify
-- Deno Deploy
-- Supabase
-- Heroku
-- Koyeb
-- Railway
-- Deta
-- Replit
-
-### インフラ・その他
-
-- Docker
-- PostgreSQL
-- Redis
-- Drizzle O/R マッパ / Prisma
-
----
+|Linkedin|<https://www.linkedin.com/in/haruki-shimizu-290a12318>|
 
 ## 職務経歴詳細
 
@@ -99,6 +36,38 @@
   - 単目的 数理最適化
 
 ---
+
+## LTイベント登壇経験
+
+[多すぎてここに書ききれないので、こちらをご覧ください。各スライドの概要欄にイベント詳細リンクも掲載しています。](https://www.docswell.com/user/shumizu418128)
+
+## カンファレンス登壇経験
+
+| イベント名 | 日付 | スライド |
+|----------|------|----------|
+| [PyCon JP 2025 (Day 2 Lightning Talks）](https://2025.pycon.jp/ja) | 2025/09/27 | [Flask-Babel webサイトのお手軽国際化対応](https://www.docswell.com/s/shumizu418128/KVME62-2025-09-29-160141) |
+| [BuriKaigi 2026](https://toyama-eng.connpass.com/event/372229/) | 2026/01/09 | [デジタル民主主義、政治抜きで。](https://www.docswell.com/s/shumizu418128/KQXVYE-2026-01-08-221249) |
+| [PyCon JP 2026](https://2026.pycon.jp/ja) | 2026/08/22 | [まじでpythonなんもわからん！を救う会](https://www.docswell.com/s/shumizu418128/K8NLPX-2026-08-22-003035) |
+
+## ボランティアスタッフ経験
+
+| イベント名 | 日付 |
+|----------|------|
+| [React Tokyo フェス 2026](https://react-tokyo.connpass.com/event/366003/) | 2026/02/28 |
+| [第十三回技術書同人誌博覧会](https://gishohaku.connpass.com/event/372013/) | 2026/05/10 |
+
+---
+
+## テックブログ
+
+| タイトル | 日付 |
+|----------|------|
+| [Go言語でPDFを作ろう](https://mobilus.hatenablog.com/entry/2025/09/24/133035) | 2025/09/24 |
+| [新卒が実践。本番クオリティのSAM活用術](https://mobilus.hatenablog.com/entry/2026/05/12/164401) | 2026/05/12 |
+| [はじめてのGoogle Cloud Next Tokyo 26 参加レポート](https://mobilus.hatenablog.com/entry/2026/08/17/192300) | 2026/08/17 |
+| [PyCon JP 2026 参加＆初めての登壇レポート](https://mobilus.hatenablog.com/entry/2026/09/01/184031) | 2026/09/01 |
+| [TypeSafe AI - 現時点でわかっていることまとめ](https://mobilus.hatenablog.com/entry/2026/09/18/155720) | 2026/09/18 |
+| [Go conference 2026 参加レポート](https://mobilus.hatenablog.com/entry/2026/10/05/112528) | 2026/10/05 |
 
 ## 業務外活動
 
@@ -145,37 +114,3 @@
 - 特に、イベント運営の邪魔になる Discord の機能「ノイズキャンセリング」をオフにできているかを設定画像分析にて確認
   - 現在画像分析といえば ChatGPT が主流だが、当時まだ ChatGPT が存在しなかったため、OpenCV, Tesseract OCR を用いた独自の画像分析プログラムを制作
 - [リポジトリはこちら](https://github.com/shumizu418128/beatbox_forest_image)
-
----
-
-## LTイベント登壇経験
-
-[多すぎてここに書ききれないので、こちらをご覧ください。各スライドの概要欄にイベント詳細リンクも掲載しています。](https://www.docswell.com/user/shumizu418128)
-
-## カンファレンス登壇経験
-
-| イベント名 | 日付 | スライド |
-|----------|------|----------|
-| [PyCon JP 2025 (Day 2 Lightning Talks）](https://2025.pycon.jp/ja) | 2025/09/27 | [Flask-Babel webサイトのお手軽国際化対応](https://www.docswell.com/s/shumizu418128/KVME62-2025-09-29-160141) |
-| [BuriKaigi 2026](https://toyama-eng.connpass.com/event/372229/) | 2026/01/09 | [デジタル民主主義、政治抜きで。](https://www.docswell.com/s/shumizu418128/KQXVYE-2026-01-08-221249) |
-| [PyCon JP 2026](https://2026.pycon.jp/ja) | 2026/08/22 | [まじでpythonなんもわからん！を救う会](https://www.docswell.com/s/shumizu418128/K8NLPX-2026-08-22-003035) |
-
-## ボランティアスタッフ経験
-
-| イベント名 | 日付 |
-|----------|------|
-| [React Tokyo フェス 2026](https://react-tokyo.connpass.com/event/366003/) | 2026/02/28 |
-| [第十三回技術書同人誌博覧会](https://gishohaku.connpass.com/event/372013/) | 2026/05/10 |
-
----
-
-## テックブログ
-
-| タイトル | 日付 |
-|----------|------|
-| [Go言語でPDFを作ろう](https://mobilus.hatenablog.com/entry/2025/09/24/133035) | 2025/09/24 |
-| [新卒が実践。本番クオリティのSAM活用術](https://mobilus.hatenablog.com/entry/2026/05/12/164401) | 2026/05/12 |
-| [はじめてのGoogle Cloud Next Tokyo 26 参加レポート](https://mobilus.hatenablog.com/entry/2026/08/17/192300) | 2026/08/17 |
-| [PyCon JP 2026 参加＆初めての登壇レポート](https://mobilus.hatenablog.com/entry/2026/09/01/184031) | 2026/09/01 |
-| [TypeSafe AI - 現時点でわかっていることまとめ](https://mobilus.hatenablog.com/entry/2026/09/18/155720) | 2026/09/18 |
-| [Go conference 2026 参加レポート](https://mobilus.hatenablog.com/entry/2026/10/05/112528) | 2026/10/05 |
