@@ -68,7 +68,13 @@
 
 | タイトル | 日付 |
 |----------|------|
+| [GBBINFO-JPNの設計図](https://qiita.com/tari3210/items/0561e91774863d165af0) | 2024/08/31 |
+| [はじめてのカンファレンスイベント #きのこ2025](https://qiita.com/tari3210/items/564d307a836537b83360) | 2025/03/10 |
+| [#技育祭 2025 春に行った話](https://qiita.com/tari3210/items/a18bdacd266994c04b1c) | 2025/03/17 |
 | [Go言語でPDFを作ろう](https://mobilus.hatenablog.com/entry/2025/09/24/133035) | 2025/09/24 |
+| [PyCon JP 2025 に参加してきた](https://qiita.com/tari3210/items/8d3b0fcbad4244bdfd23) | 2025/09/29 |
+| [多言語対応 × AI ～ひとりで20言語対応～](https://qiita.com/tari3210/items/b99b3d51d22825dec3c3) | 2025/12/22 |
+| [[コピペ可] URL・ページタイトルからSNSアカウントを判別する正規表現](https://qiita.com/tari3210/items/5d0bfdc2d88e98e6c5a4) | 2026/02/14 |
 | [新卒が実践。本番クオリティのSAM活用術](https://mobilus.hatenablog.com/entry/2026/05/12/164401) | 2026/05/12 |
 | [はじめてのGoogle Cloud Next Tokyo 26 参加レポート](https://mobilus.hatenablog.com/entry/2026/08/17/192300) | 2026/08/17 |
 | [PyCon JP 2026 参加＆初めての登壇レポート](https://mobilus.hatenablog.com/entry/2026/09/01/184031) | 2026/09/01 |
