@@ -49,6 +49,12 @@
 | [BuriKaigi 2026](https://toyama-eng.connpass.com/event/372229/) | 2026/01/09 | [デジタル民主主義、政治抜きで。](https://www.docswell.com/s/shumizu418128/KQXVYE-2026-01-08-221249) |
 | [PyCon JP 2026](https://2026.pycon.jp/ja) | 2026/08/22 | [まじでpythonなんもわからん！を救う会](https://www.docswell.com/s/shumizu418128/K8NLPX-2026-08-22-003035) |
 
+## 主催イベント
+
+| イベント名 | 日付 |
+|----------|------|
+| [あつまれ！若手エンジニアのLT＆ゆるっと交流会](https://mobilus.connpass.com/event/395464/) | 2026/08/28 |
+
 ## ボランティアスタッフ経験
 
 | イベント名 | 日付 |
