@@ -61,6 +61,7 @@
 |----------|------|
 | [React Tokyo フェス 2026](https://react-tokyo.connpass.com/event/366003/) | 2026/02/28 |
 | [第十三回技術書同人誌博覧会](https://gishohaku.connpass.com/event/372013/) | 2026/05/10 |
+| [YAPC::Tokyo 2026](https://yapcjapan.org/2026tokyo/) | 2026/11/28 |
 
 ---
 
@@ -80,6 +81,7 @@
 | [PyCon JP 2026 参加＆初めての登壇レポート](https://mobilus.hatenablog.com/entry/2026/09/01/184031) | 2026/09/01 |
 | [TypeSafe AI - 現時点でわかっていることまとめ](https://mobilus.hatenablog.com/entry/2026/09/18/155720) | 2026/09/18 |
 | [Go conference 2026 参加レポート](https://mobilus.hatenablog.com/entry/2026/10/05/112528) | 2026/10/05 |
+| [ねぇずんだもん、このissueについて説明してよ](https://mobilus.hatenablog.com/entry/2026/12/01/134550) | 2026/12/01 |
 
 ## 業務外活動
 
