@@ -81,6 +81,8 @@
 | [PyCon JP 2026 参加＆初めての登壇レポート](https://mobilus.hatenablog.com/entry/2026/09/01/184031) | 2026/09/01 |
 | [TypeSafe AI - 現時点でわかっていることまとめ](https://mobilus.hatenablog.com/entry/2026/09/18/155720) | 2026/09/18 |
 | [Go conference 2026 参加レポート](https://mobilus.hatenablog.com/entry/2026/10/05/112528) | 2026/10/05 |
+| [ビートボックスを、再構築しよう。〜GBBinfoの再設計図〜](https://qiita.com/tari3210/items/e7318c8ba7b223033561) | 2026/11/15 |
+| [Jevを「決定モデル」と呼ぶな](https://qiita.com/tari3210/items/53909e3dc22882c7be0a) | 2026/11/30 |
 | [ねぇずんだもん、このissueについて説明してよ](https://mobilus.hatenablog.com/entry/2026/12/01/134550) | 2026/12/01 |
 
 ## 業務外活動
