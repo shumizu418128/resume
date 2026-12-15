@@ -84,6 +84,7 @@
 | [ビートボックスを、再構築しよう。〜GBBinfoの再設計図〜](https://qiita.com/tari3210/items/e7318c8ba7b223033561) | 2026/11/15 |
 | [Jevを「決定モデル」と呼ぶな](https://qiita.com/tari3210/items/53909e3dc22882c7be0a) | 2026/11/30 |
 | [ねぇずんだもん、このissueについて説明してよ](https://mobilus.hatenablog.com/entry/2026/12/01/134550) | 2026/12/01 |
+| [YAPC::Tokyo 2026 参加レポート](https://mobilus.hatenablog.com/entry/2026/12/15/112045) | 2026/12/15 |
 
 ## 業務外活動
 
