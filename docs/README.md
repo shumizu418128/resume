@@ -86,6 +86,13 @@
 | [ねぇずんだもん、このissueについて説明してよ](https://mobilus.hatenablog.com/entry/2026/12/01/134550) | 2026/12/01 |
 | [YAPC::Tokyo 2026 参加レポート](https://mobilus.hatenablog.com/entry/2026/12/15/112045) | 2026/12/15 |
 
+## インタビュー
+
+| タイトル | 日付 |
+|----------|------|
+| [【インタビュー】大学の無料コーディング教室からvottiaへ－新卒エンジニアが語る「気づいたら自分で作っていた」原点－](https://note.com/vottia_0421/n/neef8388b6be9) | 2026/11/20 |
+| [AIでエンジニアの仕事はなくなる？－AIエージェント開発の現場から新卒エンジニアが答える 【vottia Voices #2】](https://note.com/vottia_0421/n/n6009f0a0ea20) | 2026/11/21 |
+
 ## 業務外活動
 
 ### Web サイト "GBBINFO-JPN"（2021年11月～）
