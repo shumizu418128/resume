@@ -114,6 +114,15 @@
 - [デジタル民主主義 2030 詳細はこちら](https://dd2030.org/)
 - [polimoney 詳細はこちら](https://dd2030.org/polimoney)
 
+### 音声 STS 電話アプリ "denwa-sts"（2026年11月～）
+
+- Asterisk ARI（WebSocket）で着信イベントを受け、ExternalMedia と RTP（8 kHz μ-law）で通話音声を扱う個人制作の電話アプリ（Go）
+- VAD で発話を区切り、llama-server の `/v1/chat/completions` へ音声入力（Gemma 4 E4B）し、返答テキストを生成
+- 日本語は VOICEVOX（ずんだもん）、英語は Piper で読み上げ。channel によりテキスト生成・音声合成を並行させ、応答時間を短縮
+- Proxmox 上で Asterisk と連携して運用
+- [リポジトリはこちら](https://github.com/shumizu418128/denwa-sts)
+- [発表資料はこちら（新卒4ヶ月、出向。Goで電話を作ることになりました / COEFL Go-JP #5）](https://www.docswell.com/s/shumizu418128/Z8NJDW-2026-12-15-193739)
+
 ---
 
 ## 業務外活動（現在 開発停止中）
