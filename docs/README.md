@@ -123,6 +123,12 @@
 - [リポジトリはこちら](https://github.com/shumizu418128/denwa-sts)
 - [発表資料はこちら（新卒4ヶ月、出向。Goで電話を作ることになりました / COEFL Go-JP #5）](https://www.docswell.com/s/shumizu418128/Z8NJDW-2026-12-15-193739)
 
+### 気合い住所パーサー "if-address"（2026年12月）
+
+- 約 27 万個の if 文で日本の住所や郵便番号を分解し、候補地を OpenStreetMap に表示する Web アプリを開発
+- Web Worker で住所を解析し、位置の照合に必要なデータを市区町村ごとに分割して読み込み量を削減
+- [アプリを試す](https://shumizu418128.github.io/if-address/) / [リポジトリはこちら](https://github.com/shumizu418128/if-address)
+
 ---
 
 ## 業務外活動（現在 開発停止中）
