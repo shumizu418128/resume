@@ -123,6 +123,23 @@
 - [リポジトリはこちら](https://github.com/shumizu418128/denwa-sts)
 - [発表資料はこちら（新卒4ヶ月、出向。Goで電話を作ることになりました / COEFL Go-JP #5）](https://www.docswell.com/s/shumizu418128/Z8NJDW-2026-12-15-193739)
 
+### ブラウザ撃ち合いゲーム "GO BULLET"（2026年12月～）
+
+- 5 人対 5 人の撃ち合いを、サーバーなしでブラウザ内の計算・保存・実況読み上げまで完結させる個人制作ゲーム
+- 試合ロジックは Rust を WebAssembly 化し、Web Worker で実行。Pyxel（Python）が画面を描画し、bridge.js が UI スレッドと計算スレッドをつなぐ
+- 戦術は進化で事前に育成したポリシーを用い、試合中の学習はない。監督として自然言語で指示を出すとチームのつまみ（並び・拠点・前進など）が変わる（任意）
+- 指示の解釈だけ Cloudflare Workers が Jev（TypeSafe AI）へ中継し、キー隠蔽と回数制限を実施。本体はクライアント完結のため静的ホスティングのみでも遊べる（指示除く）
+- 実況に Web Speech API による日本語読み上げ（2 倍速）を用いる。設定とリプレイはブラウザ内に保存
+- [公開ページ](https://go-bullet.tari3.cc/) / [リポジトリはこちら](https://github.com/shumizu418128/go-bullet)
+
+### 英語→カタカナ変換 "kiai-katakana"（2026年12月～）
+
+- 英語入力をカタカナに変換するクライアント完結の Web アプリ。辞書の 424,416 語に該当する語はその読みを用い、未登録語は綴り規則から発音を推測
+- engine.js で発音記号・綴り規則からカタカナへ変換し、app.js で gzip 圧縮のバイナリ辞書（words/kana/rules.bin）を読み込んで文章を変換
+- 複数読みがある語はクリックで候補を切り替え。辞書データは CMU Pronouncing Dictionary、JMdict、WikiPron 等を加工（CC BY-SA 4.0）
+- GitHub Pages で公開
+- [公開ページ](https://shumizu418128.github.io/kiai-katakana/) / [リポジトリはこちら](https://github.com/shumizu418128/kiai-katakana)
+
 ### 気合い住所パーサー "if-address"（2026年12月）
 
 - 約 27 万個の if 文で日本の住所や郵便番号を分解し、候補地を OpenStreetMap に表示する Web アプリを開発
